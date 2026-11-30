@@ -30,3 +30,7 @@ Outcome:
 Honestly, I am not satisfied with this project because of how unpolished it feels, and of course that is completely on me and not the creator of the tutorial. There are a lot more features and additions I could add, and I think I will keep learning and researching.
 
 
+Link to video walkthrough:
+
+https://drive.google.com/file/d/1wlHmjoy4xwUyCvhgnviBv_jzJODcw778/view?usp=sharing
+
