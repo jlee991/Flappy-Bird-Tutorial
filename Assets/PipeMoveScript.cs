@@ -4,7 +4,7 @@ public class PipeMoveScript : MonoBehaviour
 {
     public float moveSpeed= 5;
 
-    public float deadZone= -20;
+    public float deadZone= -30;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
