@@ -15,12 +15,15 @@ I didn't know what to expect, and I was caught off guard when I learned that on 
 I already had a background in programming, it was less of a problem than I thought. Of course the only way to learn is through experience, so instead of just copying everything without thinking, I watched in small sections before attempting it myself,
 and I rewatched it if I encountered any issues.
 
+
 <img width="2557" height="1350" alt="image" src="https://github.com/user-attachments/assets/446f07bf-1720-48ae-928d-25f5376ccefa" />
 Here is what the Unity UI looks like. It looks very complicated at first, and it still is, but since this game was so simple, I didn't let myself be overwhelmed by the amount of features it offered, and instead focused on the fundamentals.
 
 
+
 <img width="1557" height="860" alt="image" src="https://github.com/user-attachments/assets/ae6074f7-dca4-465a-9f8b-756e94730758" />
 I used VSCode to write scripts used in the game for objects such as the bird, pipes, and collision mechanics. C# was a new language to me, but it did feel familiar to languages I already know.
+
 
 Outcome:
 
